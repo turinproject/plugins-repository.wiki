@@ -1,4 +1,6 @@
 # Navigation
 * [Home](Home)
-* [Getting Started](Installation)
+* [Setup](Setup)
+* [Features](Features)
+* [Cheat Sheet](Commands)
 * [Future Directions](Future)

@@ -1,13 +1,7 @@
 
 
 # Turin Project
-A Self Contained Plugin Repository
-
-* Getting started
-* Local Environment Setup
-* Netlify Setup
-* Github Setup
-* [Future Directions](Future)
+A Self Contained Web Based Plugin Repository
 
 ## Why
 
