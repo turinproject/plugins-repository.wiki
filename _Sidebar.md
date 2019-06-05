@@ -2,5 +2,7 @@
 * [Home](Home)
 * [Setup](Setup)
 * [Features](Features)
-* [Cheat Sheet](Commands)
+* Documentation
+  - [Environment Commands](Commands)
+  - [Front Matter Fields](Fields)
 * [Future Directions](Future)

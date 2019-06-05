@@ -22,36 +22,3 @@ Plugin Content deployment follows the code workflow below:
 * Using GatsbyJS, corresponding markdown and json files are generated for persistent storage within the repository. (Once a plugin is created during build, it will not overwrite these data files again from the GitHub v4 API build process. This means updating the README in a plugin repository will not see a corresponding update in this repository).
 
 The workflow above can be implemented manually and make for easy plugin repository maintenance. This project also provides documentation on how to automate this process, so plugin submission can be accomplished without manual intervention by the repository maintainer.
-
-
-# Set Up
-
-* Github Setup
-* Netlify Setup
-* Workflow Image
-
-# Netlify Setup
-
-* Enable [Git Gateway](https://www.netlify.com/docs/git-gateway/)
-* Adding ENV variables
-
-# Commands:
-
-* npm Commands
-* deployment
-
-# Plugin Front Matter
-* Table of all fields and defaults/options
-
-# Plugin Contributors & Managing Git Events
-
-* Github App
-* GraphQL query of collaborator Information
-
-# Managing Permissions
-
-* Github CODEOWNERS file
-* plugin directories for md
-
-
-# Project Future Direction
