@@ -7,7 +7,7 @@ A Self Contained Plugin Repository
 * Local Environment Setup
 * Netlify Setup
 * Github Setup
-* Future Directions
+* [Future Directions](Future)
 
 ## Why
 
