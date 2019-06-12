@@ -1,4 +1,0 @@
-# Commands:
-
-* npm Commands
-* deployment

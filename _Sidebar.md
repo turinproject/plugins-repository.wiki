@@ -1,8 +1,11 @@
-# Navigation
-* [Home](Home)
-* [Setup](Setup)
-* [Features](Features)
-* Documentation
-  - [Environment Commands](Commands)
-  - [Front Matter Fields](Fields)
-* [Future Directions](Future)
+### Table Of Contents
+
+* [Abstract](Home.md/#abstract)
+* [Features](Features.md)
+* [Setup](Setup,md)
+* [Documentation](Documentation.md)
+  - [Environment Commands](Documentation.md/#commands)
+  - [Front Matter Fields](Documentation.md/#fields)
+* [Future Directions](Future.md)
+* [Tools](Tools.md)
+* [Credits](Credit.md)

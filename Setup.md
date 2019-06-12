@@ -1,5 +1,6 @@
 # Set Up
 
+* Development Environment Setup
 * Github Setup
 * Netlify Setup
 * Workflow Image
